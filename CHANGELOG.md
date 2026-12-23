@@ -4,6 +4,9 @@ This file records user-visible changes, important development workflow changes, 
 
 ## Unreleased
 
+- A production build keeps the sign-in link out of the `/api/auth/request-magic-link` response; it is in the server log. Local dev sign-in is unchanged.
+- The sign-in redirect accepts only paths on this site, and a cookie that is not URI-encoded no longer breaks requests.
+
 - Reworked the admin generation detail page into a schema-aware run inspector with readable request context, interpreted outputs, provider usage metrics, and a complete expandable field explorer in place of raw JSON dumps.
   - Added recent generated results directly to the usage desk, with period-aware links into each readable run and session/round identifiers on future generation events.
 
